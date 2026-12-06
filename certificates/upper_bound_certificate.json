@@ -1,0 +1,61 @@
+{
+  "certified_prime_ideals": 7566281,
+  "extension_relations": 7559480,
+  "scale": 8,
+  "endpoint_numerator": "31193933632131099175348972637986561927618289750739529086449819643346929940824046240028620447956028803304097385536789716108844948501902127549",
+  "minimum_numerator": "696051114556002518290000624292599254824021069359255874895244151077339430669713502773515708612484",
+  "positive_grid_cells": 2465,
+  "ordinary_subgroup_order": 1048576,
+  "unit_saturation_limit": 12075,
+  "unit_log_floor": "24025190679358448571391228403512843858782",
+  "root_number": -1,
+  "ordinary_subgroup_type": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    4
+  ],
+  "half_ideal_dependency": [
+    2,
+    3,
+    5,
+    6,
+    11,
+    12,
+    13,
+    14,
+    19,
+    20
+  ],
+  "rank": 25,
+  "selmer_dimension": 25,
+  "class_group_2_rank": 19,
+  "sha_2_primary_order": 1,
+  "class_index_options": [
+    1,
+    3
+  ],
+  "residue_upper": "27.209390",
+  "quantum_lower": "6.85871253248647",
+  "counts": [
+    52220407715,
+    78330521846,
+    26110103443
+  ],
+  "boundary_values": 23
+}

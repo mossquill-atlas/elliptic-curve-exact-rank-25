@@ -1,0 +1,25 @@
+{
+  "snapshotSha256": "c27109897310a2349ec0b912864ec040eb0afcca475a760136815804c8037d32",
+  "entries": 8785,
+  "highestLowerBound": 32,
+  "sameJ": 0,
+  "rivals": 567,
+  "boardLimit": 10,
+  "localAdmissionTest": false,
+  "judgement": {
+    "placement": {
+      "naive": 143,
+      "faltings": 149,
+      "conductor": 120,
+      "disc": 150
+    },
+    "torsion": {
+      "naive": 143,
+      "faltings": 149,
+      "conductor": 120,
+      "disc": 150
+    },
+    "families": {}
+  },
+  "submissionMade": false
+}

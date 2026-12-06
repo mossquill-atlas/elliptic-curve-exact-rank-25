@@ -1,0 +1,100 @@
+{
+  "scope": "archived original computation; elapsed times for individual stages can overlap",
+  "stages": [
+    {
+      "lower_exclusive": 10000,
+      "upper_inclusive": 134217728,
+      "primes": 7602324,
+      "wall": 0.46405061999985264,
+      "user": 2.299703,
+      "system": 0.139018,
+      "peak_kib": 48896,
+      "returncode": 0,
+      "classifier": "integer Montgomery and discriminant"
+    },
+    {
+      "lower_exclusive": 134217728,
+      "upper_inclusive": 68719476736,
+      "primes": 2866794962,
+      "wall": 148.42144576200008,
+      "user": 1037.511671,
+      "system": 0.154281,
+      "peak_kib": 49280,
+      "returncode": 0,
+      "classifier": "integer Montgomery and discriminant"
+    },
+    {
+      "lower_exclusive": 68719476736,
+      "upper_inclusive": 549755813888,
+      "primes": 18277509435,
+      "wall": 1087.7819008330002,
+      "user": 7011.35439,
+      "system": 0.867574,
+      "peak_kib": 49920,
+      "returncode": 0,
+      "classifier": "integer Montgomery and discriminant"
+    },
+    {
+      "lower_exclusive": 549755813888,
+      "upper_inclusive": 1099511627776,
+      "primes": 20051180846,
+      "wall": 986.5368144000004,
+      "user": 2475.591237,
+      "system": 0.366355,
+      "peak_kib": 36744,
+      "returncode": 0,
+      "classifier": "eight-lane Lucas recurrence"
+    },
+    {
+      "lower_exclusive": 1099511627776,
+      "upper_inclusive": 2199023255552,
+      "primes": 39113482640,
+      "wall": 1113.1033124040005,
+      "user": 5032.91133,
+      "system": 0.963845,
+      "peak_kib": 63892,
+      "returncode": 0,
+      "classifier": "eight-lane Lucas recurrence"
+    },
+    {
+      "lower_exclusive": 2199023255552,
+      "upper_inclusive": 3298534883328,
+      "primes": 38397539637,
+      "wall": 1402.724678738,
+      "user": 4853.087929,
+      "system": 0.572461,
+      "peak_kib": 37768,
+      "returncode": 0,
+      "classifier": "eight-lane Lucas recurrence"
+    },
+    {
+      "lower_exclusive": 3298534883328,
+      "upper_inclusive": 4398046511104,
+      "primes": 37946923160,
+      "classifier": "eight-lane Lucas recurrence",
+      "wall": 684.2243830939997,
+      "user": 4979.650264,
+      "system": 0.5834849999999999,
+      "peak_kib": 74396,
+      "returncode": 0
+    }
+  ],
+  "cpu_seconds_sum": 25396.053543,
+  "stage_wall_seconds_sum": 5423.256585851001,
+  "maximum_reported_sieve_process_rss_kib": 74396,
+  "frobenius_classifications": 156661033004,
+  "through_three_times_two_to_the_40": {
+    "frobenius_classifications": 118714109844,
+    "scalar_quadratic_character_tests": 21151906721,
+    "scalar_lucas_ladders": 10575994111,
+    "scalar_lucas_nonleading_bit_steps": 374796594115,
+    "scalar_lucas_montgomery_multiplications": 760169182341,
+    "scalar_pure_cubic_exceptions": [
+      3812077
+    ],
+    "accelerated_prime_classifications": 97562203123,
+    "maximal_order_small_euler_factors": 1229
+  },
+  "additional_interval_prime_classifications": 37946923160,
+  "shipped_histogram_bytes": 2266563
+}

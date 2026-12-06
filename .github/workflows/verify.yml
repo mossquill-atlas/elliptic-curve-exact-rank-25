@@ -1,0 +1,14 @@
+name: Point certificates
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  points:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: sha256sum -c SHA256SUMS.source --quiet
+      - run: python3 verify.py --points
+      - run: python3 tests/point_origins.py

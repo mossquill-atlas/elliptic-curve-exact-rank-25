@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the paper and identify the certificate release you verified."
+title: "An elliptic curve over Q of unconditional Mordell–Weil rank 25 and trivial 2-primary Tate–Shafarevich group"
+authors:
+  - name: "Cubic Trace Notes"
+version: "1.0.0"
+type: software
+license:
+  - MIT
+  - CC-BY-4.0

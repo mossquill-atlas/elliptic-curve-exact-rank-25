@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.o
+*.aux
+*.log
+*.blg
+*.bbl
+*.out
+/run/
+certificates/arithmetic/extensions.gz

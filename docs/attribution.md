@@ -1,0 +1,9 @@
+# Attribution and rights
+
+Cubic Trace Notes is the public author of the manuscript and verification materials. OpenAI Codex assisted with developing the mathematical arguments, writing and checking the programs, and drafting the exposition.
+
+The public discriminant-1152 pencil is documented by the ICARM 4239 entry of Noam Elkies, Zev Klagsbrun and Samuel Li. The coordinates on the fiber at −387/257 were already present in the earlier section and bisection computation. This release reproduces that ordered list. It supplies polynomials for 17 sections, 12 rational lifts on quadratic covers and 29 integral group identities linking them to the listed points. No priority for the 25 points is claimed. [ICARM curve 4239](https://elliptic-rank.icarm.cloud/curve/4239) · [Elkies on the fibration and base changes](https://arxiv.org/abs/2608.25406)
+
+John Cremona and Armand Brumer developed the quadratic-character independence method. Ritik Jain's rankbound software furnished candidate relations. All mathematical uses of those relations are recertified in this field. No source from the external rankbound, ICARM, PARI, FLINT, primesieve or primecount projects is redistributed in this release. The programs implementing the certificate call publicly available arithmetic software. The optional upstream ICARM check runs in its own checkout, with its original licence. [Cremona](https://johncremona.github.io/papers/filter.pdf) · [Rankbound](https://doi.org/10.5281/zenodo.24706902) · [ICARM source](https://github.com/icarm/elliptic-rank)
+
+The accompanying programs and input files document the mathematical calculations. The references in the manuscript credit the theorems used. Mathematical facts in earlier work retain their original attribution. See LICENSE for the scope of the original author's grant.

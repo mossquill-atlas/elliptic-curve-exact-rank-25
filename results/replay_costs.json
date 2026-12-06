@@ -1,0 +1,46 @@
+{
+  "description": "Recorded measurements for completed local verification stages.",
+  "coverage": "The arithmetic replay used saved prime histograms. The complete independent prime recount has no final timing record in this audit.",
+  "stages": [
+    {
+      "stage": "Saved-histogram arithmetic and analytic replay",
+      "elapsed_seconds": 881.7837725930003,
+      "user_cpu_seconds": 502.986057,
+      "system_cpu_seconds": 3.393478,
+      "peak_process_rss_kib": 837788,
+      "exit_code": 0
+    },
+    {
+      "stage": "Direct finite-field root comparisons",
+      "elapsed_seconds": 14.64385343899994,
+      "user_cpu_seconds": 5.467388,
+      "system_cpu_seconds": 0.763525,
+      "peak_process_rss_kib": 175912,
+      "exit_code": 0
+    },
+    {
+      "stage": "Complete scalar and vector histogram comparisons in two test intervals",
+      "elapsed_seconds": 61.40324349999901,
+      "user_cpu_seconds": 51.448449,
+      "system_cpu_seconds": 0.772385,
+      "peak_process_rss_kib": 174576,
+      "exit_code": 0
+    },
+    {
+      "stage": "Independent cumulative prime counts",
+      "elapsed_seconds": 2.164459338000597,
+      "user_cpu_seconds": 0.918169,
+      "system_cpu_seconds": 0.032218,
+      "peak_process_rss_kib": 29836,
+      "exit_code": 0
+    },
+    {
+      "stage": "Alternative tail quadrature",
+      "elapsed_seconds": 8.270843202999458,
+      "user_cpu_seconds": 3.067479,
+      "system_cpu_seconds": 0.20927099999999998,
+      "peak_process_rss_kib": 93496,
+      "exit_code": 0
+    }
+  ]
+}

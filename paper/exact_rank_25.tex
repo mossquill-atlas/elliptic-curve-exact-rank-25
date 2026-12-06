@@ -1,0 +1,322 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.93in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,hyperref,microtype}
+\hypersetup{hidelinks,pdfauthor={Cubic Trace Notes},pdftitle={An elliptic curve over Q of unconditional Mordell-Weil rank 25}}
+\newcommand{\Q}{\mathbb Q}\newcommand{\QQ}{\mathbb Q}
+\newcommand{\F}{\mathbb F_2}\newcommand{\FF}{\mathbb F_2}
+\newcommand{\N}{\mathrm N}\newcommand{\Cl}{\operatorname{Cl}}\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\rk}{\operatorname{rank}}\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Sha}{\mathop{\mathrm{\amalg}}}\newcommand{\Res}{\operatorname*{Res}}
+\newcommand{\sect}[1]{\section{#1}}\newcommand{\ssect}[1]{\paragraph{#1.}}
+\newcommand{\cutoff}{2^{42}}\newcommand{\countzero}{52,220,407,715}
+\newcommand{\countone}{78,330,521,846}\newcommand{\countthree}{26,110,103,443}
+\newcommand{\finitecap}{3.228612445}\newcommand{\tailcap}{0.073924144}\newcommand{\errorcap}{0.001025534}
+\newcommand{\logcap}{3.303562123}\newcommand{\finalcap}{27.209390}
+\setlength{\emergencystretch}{2em}
+\title{An elliptic curve over $\mathbb Q$ of unconditional Mordell--Weil rank 25 and trivial $2$-primary Tate--Shafarevich group}
+\author{Cubic Trace Notes}\date{6 December 2026}
+\begin{document}\maketitle
+\begin{abstract}
+We determine the Mordell--Weil rank of the fiber at $T=-387/257$ of the discriminant-$1152$ K3 pencil. Its 25 previously exhibited independent rational points span the $2$-Selmer group. In its cubic division field we certify a subgroup of order $2^{20}$, a fundamental unit and an unconditional upper bound of $27.209390$ for the Dedekind zeta residue. The class number formula gives subgroup index less than four. Local descent and $2$-primary Selmer parity force the index to be odd. Consequently the Mordell--Weil group is free of rank 25 and the entire $2$-primary Tate--Shafarevich group vanishes. The proof includes an executable certificate and an exhaustive Frobenius census through $2^{42}$.
+\end{abstract}
+\section{The curve and the assertion}
+\textbf{Theorem.} Let $E$ be given by $y^2+xy=x^3+Ax+B$, where
+\begin{align*}
+ A&=-261411820080501112503606683608271098694265,\\
+ B&=56597321311969268152493672622281648529765851691748629210303225.
+\end{align*}
+Then $E(\Q)\simeq\mathbb Z^{25}$, $\dim_{\F}\Sel_2(E/\Q)=25$ and $\Sha(E/\Q)[2^\infty]=0$.
+The Sylow $2$-subgroup of the ordinary class group of $K=\Q[X]/(X^3+X^2+16AX+64B)$ is $(\mathbb Z/2)^{18}\oplus\mathbb Z/4$.
+The 25 points in Appendix A generate a subgroup of index coprime to six.
+The proof uses no hypothesis on zeta zeros, the Birch--Swinnerton-Dyer conjecture or finiteness of $\Sha$.
+
+The discriminant-$1152$ surface and the rank-17 fibration belong to the high-rank construction of Elkies, Klagsbrun and Samuel Li. See Elkies for the geometry and related fibrations \cite{elkies,ICARM}. An earlier computation on this particular pencil recovered the 25 points by specializing sections and rational bisections. We take its point coordinates as inputs. The geometric witness gives 17 polynomial sections and 12 lifts with $v^2=F(T)$, $\deg F\le2$. Substitution in the Weierstrass equation gives two polynomial components of degree at most 12; evaluations at 13 distinct integers prove the two identities. On the chosen fiber 29 exact group identities express the section and lift values in the listed points, and the coefficient matrix has rank 25 modulo two. The certificate verifies all 29 identities. The direct point checks below are independent of this origin. The contribution here is the matching upper bound. The record table lists Samuel Li's unconditional exact rank 22 and a distinct lower-bound record of 32 points \cite{dujella}. In particular the arithmetic task here is to exclude additional rational directions on a known fiber.
+
+The pencil is $y^2+(Lx+B_T)y=x(x+D_T)(x+E_T)$, with $B_T=pE_T+qD_T+pq(L-p-q)$. In ascending powers of $T$ the coefficient vectors are
+\[
+\begin{array}{rl}
+L=&(32416,-828066,466548),\\
+p=&(103008,-1076788,-478380),\\
+q=&(81622,-180205,82612),\\
+D_T=&(-53374213248,239872553168,11566653808,\\
+ &\qquad -91335649060,-26666192028),\\
+E_T=&(-24372268764,76235905664,-104259187849,\\
+ &\qquad 118525002574,-47423161625).
+\end{array}
+\]
+Homogenize these quadratics and quartics at $(-387,257)$; equivalently scale the affine fiber coordinates by $257^4,257^6$. The change from minimal to resulting integral coordinates is $(x',y')=(u^2x+r,u^3y+u^2sx+t)$ with
+\[
+ (u,r,s,t)=(2,-186097087977574824984,-77187044044,67752539821002606691945986563400).
+\]
+Direct substitution gives the equation in the theorem. Tate's algorithm verifies local minimality, the discriminant factorization and all the local root numbers.
+
+\section{The points and the cubic field}
+The completed square gives $Y^2=f(X)$ with $X=4x$, $Y=4(2y+x)$. The field $K$ has one real place, one complex place and discriminant
+{\footnotesize\[
+ D_K=-532608444802886936785848881240332494358714329670280147818951130300137672119569287361770247844 .
+\]}
+Here and below $D=|D_K|$. The index of $\mathbb Z[\alpha]$ is $c=340009153735680000$. Together with $1,\alpha$, the element
+\[
+ (\alpha^2+1143107309855798588521\alpha-2788392747525345200038090142715221874649320)/c
+\]
+is an integral basis. The verifier certifies the maximal order, all bad primes, the minimal model and all point equations. Good reduction counts eliminate every rational torsion prime. For each $x_i=X_i/d_i^2$ in lowest terms take $\gamma_i=4X_i-d_i^2\alpha$. Its norm is $(4d_i^3(2y_i+x_i))^2$.
+
+At a good odd prime where the two-division cubic has a simple root, reduction followed by the local quadratic character is a homomorphism on $E(\Q)/2E(\Q)$. At a point reducing to that two-torsion point one evaluates the derivative in the corresponding squareclass. The verifier checks the good primes, simple roots, entries and binary matrix rank 25. A separately verified matrix over $\mathbb F_3$ also has rank 25. Since torsion is trivial, any nonzero relation would give one with an odd coefficient after division by its common factor. The binary certificate excludes that relation.
+
+Let $W$ denote the span of the 25 rational Kummer classes. The 25 principal ideals $(\gamma_i)$ use 85 prime ideals. Their valuation parity matrix has rank five. Its displayed kernel basis gives 20 products $\eta_j$ and integral ideals $H_j$ with $H_j^2=(\eta_j)$. These products are independent squareclasses because the $\gamma_i$ are independent. Their images $[H_j]\in G[2]$ have dimension at least 19, since positive units modulo squares have dimension one.
+
+At odd finite places each $K(\sqrt{\eta_j})/K$ is unramified, and the unique real place splits. At a dyadic prime of ramification index $e$, all units $1+\mathfrak p^{2e+1}$ are squares by Hensel's lemma. The verifier evaluates Hilbert symbols against generators of the remaining finite unit quotient. The rational dyadic factor gives zero. At the ramified quadratic factor the row space is generated by
+\[
+ (1,1,0,1,1,0,1,0,0,1,1,1,0,1,0,1,0,0,1,1).
+\]
+Thus exactly 19 independent squareclasses in this span give everywhere unramified, real-split quadratic characters. Artin reciprocity identifies them with characters $\chi_1,\dots,\chi_{19}$ of $G$. At an ideal $\mathfrak p$, the local Hilbert symbol of a radicand against a uniformizer gives its Frobenius value. The 19 pivot ideals have underlying rational primes
+\[
+ 2,3,5,11,13,17,19,29,37,37,41,53,59,59,61,67,67,71,79 .
+\]
+Their matrix is invertible. On the 20 half ideals the $19\times20$ matrix has rank 18. The certificate specifies each ideal matrix in this integral basis. The certificate records the ordered character matrices.
+
+
+For the torsion calculation $\#E(\mathbb F_7)=13$ and $\#E(\mathbb F_{47})=61$. Prime-to-$p$ torsion injects at good reduction; these two orders, including the crossed checks at 7 and 47, exclude every torsion prime. The ternary test uses primes for which $3\parallel\#E(\mathbb F_p)$, projects by multiplication by $\#E(\mathbb F_p)/3$, and takes the discrete logarithm in the displayed group of order three. The Kummer map and its local version are the usual odd-degree cubic descent \cite{schaefer,cremona}.
+\sect{What the finite ideal relations prove}
+Write $G=\Cl(K)$. Let $J\subset G$ be the subgroup generated by the degree-one prime ideals of norm $<67\,631$ and let $B_0$ be its image in $G/2G$.
+Put $\beta=(980582934370143548520-\alpha)/c$. Its primitive binary cubic $F(a,b)=c\N(a-b\beta)$ has coefficients, from $b^3$ through $a^3$,
+\[
+ \begin{aligned}
+ c_0&=-4011251136440464217886807937,&c_1&=-3817427953022572466781808,\\
+ c_2&=-2941748803110430645561,&c_3&=340009153735680000 .
+ \end{aligned}
+\]
+Its discriminant is $D_K$. Set $I=(1,\beta)$, of norm $1/c$. For coprime integers $a,b$, $(a-b\beta)I^{-1}$ is an integral ideal of norm $|F(a,b)|$. At $p\nmid c$ the power order generated locally by $\beta$ is maximal from the discriminant. A prime over $p$ dividing this ideal is the unique degree-one prime with projective root $a/b$ modulo $p$. At primes dividing $c$, the verifier checks all residue degrees, distinct projective labels and the valuations of $I$ in the maximal order. At an infinite root one uses $a/\beta-b$ in the local ring. Thus a complete factorization of $F(a,b)$ recovers the signed valuation row after restoring $(1,\beta)$. Its odd valuations are the infinite-root labels at $2,13,17,23,31,43$. A rational prime all of whose factors have degree one also supplies its principal relation with ramification exponents.
+
+There are 6,801 degree-one labels of norm $<67\,631$. A list of 13,329 genuine principal relations contains 1,723 rational-prime rows. Elimination processes every outside column before the inside columns. Exactly 6,782 pivots are left inside. More explicitly, this number is the rank of the whole matrix minus the rank of its restriction to the outside columns. Each resulting relation involves only inside labels modulo squares. This proves $\dim B_0\le19$ unconditionally. The nineteen Frobenius pivots above prove the reverse inequality.
+
+A further 7,559,480 relations certify 7,566,281 distinct degree-one prime ideals in the same subspace, counting the original labels. Each added row introduces a single prime factor of multiplicity one outside the certified set. The checker recovers every omitted factor of large norm in the compact input by exact division and a primality test. A batch gcd takes out the part of the norm supported on the small rational primes. This compact encoding relies only on the elementary fact that an omitted degree-one prime of norm $<67\,631$ is already in $B_0$.
+
+\sect{The local elliptic conditions}
+Let $\mathcal U$ be the space of all unramified, real-split quadratic characters of $K$, embedded in $K^*/K^{*2}$. Its elements have square rational norm, since their finite valuations are even and their real sign is positive. Write $v_i\in\F$ for the unramified Frobenius bits above a rational prime $p$. Every such character satisfies $\sum e_i v_i=0$ from the principal ideal $(p)$. The table gives the exact restrictions for membership in the elliptic image. Pairs give $(e_i,f_i)$, in the order recorded by their ideal matrices.
+\begin{center}\small\begin{tabular}{@{}lll@{}}\toprule
+$p$ & local primes & allowed unramified Frobenius vectors \\\midrule
+$2,3,11,1009$ & $(1,1),(2,1)$ & $(0,b)$\\
+$8291$ & $(2,1),(1,1)$ & $(b,0)$\\
+$3537192985357214740145572995111927363791$ & $(1,1),(2,1)$ & $(0,b)$\\
+$5994502599244454028968973897143965500359$ & $(2,1),(1,1)$ & $(b,0)$\\
+$5$ & $(1,1),(1,1),(1,1)$ & $(b,b,0)$\\
+$13,17$ & $(1,1),(1,1),(1,1)$ & $(0,b,b)$\\
+$23$ & $(3,1)$ & $(0)$\\
+$31$ & $(1,1),(1,2)$ & $(0,0)$\\
+$43$ & $(1,1),(2,1)$ & $(0,0)$\\\bottomrule\end{tabular}\end{center}
+Here $b$ runs through $\F$. For odd local factors the valuation parity and the Hilbert symbol with a uniformizer give complete squareclass coordinates. At 2 the verifier uses Hilbert symbols with a uniformizer and the preceding generators of local units. If there are $d$ prime factors above $p$, then $\dim E(\Q_p)[2]=d-1$. The local group $E(\Q_p)/2$ has dimension $d-1+\mathbf 1_{p=2}$ by the local group structure, and injects by Kummer theory. At all 13 bad primes the 25 rational-point columns have this full rank. Intersecting their column span with the unramified subspace gives the table. Odd good primes impose just the unramified condition, since reduction has a pro-$p$ kernel and $E[2]$ is unramified there. The real norm-square condition suffices in signature $(1,1)$.
+
+After the principal relations $(p)$, the extra restrictions in the table concern five ideals. In the displayed order they are prime 3 over 5, prime 1 over 13, prime 1 over 17, prime 1 over 31 and prime 2 over 43. Each lies in $B_0$. The 19 known characters vanish on each. Since $\dim B_0=19$, the pivot calculation shows these five ideals are zero in $G/2G$. Hence every member of $\mathcal U$ satisfies every local elliptic condition.
+
+The global parity-of-valuations image of the Selmer group has dimension five. The complete local matrices give one possible direction at each of $5,13,17,31,43$, none elsewhere, and $W$ realizes all five jointly. After subtracting $W$, every valuation is even. The full local image at 2 has unit-symbol rank one, and one even-valuation point product realizes that ramification. Subtracting it if necessary gives an everywhere unramified class. Therefore $\Sel_2=W+\mathcal U$, and $W\cap\mathcal U$ consists of the 19 characters already exhibited. Restriction identifies them with $B_0^*$, so the characters trivial on $B_0$ give a direct complement to $W$. Here $W$ is the Kummer image of the point span. Writing $q=\dim\operatorname{Hom}(G/J,\F)$ and $g=\dim G[2]$ gives
+\[
+g=19+q,\qquad \Sel_2(E/\Q)=W\oplus\operatorname{Hom}(G/J,\F),\qquad\dim\Sel_2(E/\Q)=25+q.
+\]
+Indeed the natural quotient is $G/(J+2G)$, and a finite abelian group and its $2$-torsion have equal dimensions after taking the former modulo two.
+
+\section{The integral subgroup and its saturation}
+\ssect{Signed relations} There are $s=1082$ specified prime ideals $S_i$ generating $J$. The certificate verifies 6,988 integral eliminations proving this assertion. Each elimination has a single new prime $P$ of exponent one. It gives both an integer vector $a_P$ representing its class and a correction $\xi_P$ with $(\xi_P)=P\prod_i S_i^{-a_{Pi}}$. For a seed prime take $\xi_{S_i}=1$ and the associated standard basis vector. If $(\gamma)=\prod P^{e_P}$ is a subsequent relation, $u_\gamma=\gamma\prod\xi_P^{-e_P}$ is then an actual $S$-unit, with divisor $\sum e_P a_P$. Here $\gamma$ is $a-b\beta$ or a rational prime and all signs include the fractional ideal $I$.
+
+Form the matrix $V$ of 4,826 such divisors in $\mathbb Z^{1082}$. Three square minors give exact determinants of bit lengths 3,201, 3,198 and 3,200. Their absolute gcd is $2^{20}$. Modulo two the rank is 1,063. If $X$ consists of integral lifts of a basis of its 19-dimensional right kernel, the rank of $[V\mid VX/2]$ modulo two is 1,081. A character column lifts modulo four exactly when its image under $VX/2$ lies in the image of $V$ modulo two. In Smith coordinates this last rank difference counts 18 invariant factors with valuation one. One factor is divisible by four. The gcd bound therefore gives the exact quotient of $\mathbb Z^s$ by the displayed rows, of type $(\mathbb Z/2)^{18}\oplus\mathbb Z/4$.
+
+\ssect{Saturation in the actual subgroup} Append to the valuation rows 40 quadratic residue symbols of $u_\gamma$ at explicit good degree-one primes $p\equiv1\pmod4$, together with the row of the ordinary unit constructed below. Each symbol kills rational signs. The augmented matrix has rank $1083=s+1$. Dirichlet's $S$-unit theorem gives exactly this dimension for $S$-units modulo signs and squares. Their generated subgroup therefore surjects modulo two onto all $S$-units modulo sign, and the same holds on passing to their valuation lattices. The index of the displayed row lattice in the true principal valuation lattice is odd. It divides $2^{20}$, hence is one. This proves
+\[
+ J\simeq(\mathbb Z/2)^{18}\oplus\mathbb Z/4.
+\]
+
+\section{A regulator lower bound from the ordinary subgroup}
+All prime ideals admitted by the large-prime eliminations lie in $J$ integrally. Every step has exactly one new factor, counted with multiplicity, and the support of $(1,\beta)$ is already in $J$. The different has class in $J$. Away from divisors of $c$ it is generated by $f'(\alpha)$; above a divisor of $c$ the degree-one factors are small, any degree-two factor is complementary to a degree-one factor in $(p)$, and an inert factor is principal.
+
+Let $n=[G:J]$. The root number of an unramified ordinary class character is its value on the different or its inverse, by the Hecke functional equation. All characters of $G/J$ therefore have root number one. Complex conjugation permutes these characters. Define
+\[
+ G_\infty(s)=\pi^{-s/2}\Gamma(s/2)(2\pi)^{-s}\Gamma(s),\qquad
+ V(z)=2\int_0^\infty e^{-\pi u^2-2\pi z/u}\,du/u .
+\]
+The Mellin transform of $V$ is $G_\infty$. Write $S_J(t)=\sum_{[\mathfrak a]\in J} V(\N\mathfrak a/t)$ over nonzero integral ideals, and $\kappa=\operatorname{res}_{s=1}\zeta_K(s)$. Character orthogonality, Mellin inversion, the functional equation and the two poles of the trivial completion give
+\[
+ S_J(C\sqrt D)-C S_J(\sqrt D/C)=(C-1)\kappa\sqrt D/(2\pi n).
+\]
+The residues at 1 and 0 are opposite, and $G_\infty(1)=1/(2\pi)$. Both vertical integrals converge by the gamma factors.
+
+Let $\Theta(t)$ be the sum with this kernel over the free monoid on the 7,566,281 certified prime ideals. Unique ideal factorization writes every ideal occurring in $S_J$ as a monoid element times a coprime remainder $\mathfrak b$ with class in $J$. Thus the normalized left side is a sum over these remainders of
+\[
+ P(t)=\frac{\Theta(Ct)-C\Theta(t/C)}{C-1},\qquad t=\sqrt D/\N\mathfrak b .
+\]
+The calculation proves $P(t)>0$ for $0<t\le\sqrt D$ at $C=8$. Keeping $\mathfrak b=1$ now gives $n\le\kappa\sqrt D/(2\pi P(\sqrt D))$.
+
+\ssect{Positivity over the continuum} For $\lambda\ge1$ the substitution $u\mapsto\lambda^{1/3}u$ and AM--GM give
+$V(\lambda z)\le e^{-3\pi(\lambda^{2/3}-1)z^{2/3}}V(z)$. This proves termwise positivity for $t\le 2^{\max(\log_2 C-3,0)}$. Thereafter divide the $\log_2 t$ axis into cells of width $1/16$. Monotonicity of $\Theta$ gives a lower bound throughout a cell using its left endpoint in the first term and its right endpoint in the second.
+
+For each prime norm $p$, round $64\log_2 p$ down or up using integer powers and bit lengths. For the histogram $b_j$ of the rounded exponents, the coefficients of $\prod_j(1-z^j)^{-b_j}$ count monoid ideals with those rounded weights. Upward rounding gives a lower bound on the theta sum, downward rounding an upper bound. Further outward rounding places each total on the $1/16$ grid. The verifier inverts the exact truncated integer Euler product through total log norm 204. It bounds $V$ by positive rectangular quadrature on $\log_2 u\in[-260,4]$ with mesh $1/64$. The two omitted integral tails are bounded by $2e^{-a}/a+e^{-b}/b$, $a=2\pi 2^{260-204}$ and $b=256\pi$. Integer convolution and directed Arb bounds come before the final comparison. For the omitted Euler tail, $V(z)\le(2/z)e^{-3\pi(1-2^{-2/3})z^{2/3}}$. Multiplying by the rounded Euler product at 1 bounds this tail by $2^{-320}$ for all dual arguments used. The certificate records the positive minimum and the endpoint numerator from all 2,465 cells.
+
+
+The class number formula here reads $\kappa\sqrt D/(2\pi)=|G|R_K$, since $(r_1,r_2)=(1,1)$ and the only roots of unity are $\pm1$. Hence $|J|R_K\ge P(\sqrt D)>2.0862\cdot10^{42}$. This lower bound does not use an upper estimate for $\kappa$.
+\sect{The fundamental unit and all twenty half ideals}
+The file \texttt{regulator\_unit.json.gz} specifies $\varepsilon$ as 6,843 nonzero integer powers of rational primes or elements $a-b\beta$. Direct summation gives valuation zero at every prime ideal. At the unique real embedding, $L=\log|\varepsilon|$ satisfies $b_0<L<b_0+1$, with
+\[
+ b_0=24025190679358448571391228403512843858782.
+\]
+This calculation uses the real root of the defining cubic with ball arithmetic at 6,516 bits. The largest input exponent has 6,236 bits. A convenient construction uses eight additional rows of $V$. Solve their exact rational coordinates on a nonsingular minor, clear denominators, and undo the signed triangular corrections. This gives eight ordinary units. Integer combinations of these units give the displayed $\varepsilon$. The verifier starts directly with its compact product.
+
+If $L=bR_K$, then $b$ is a positive integer. The lower bound on $|J|R_K$ and the proved order of $J$ give $b<12076$. For each of the 1,446 primes $\ell\le12075$ the certificate exhibits a degree-one residue field $\mathbb F_p$ with $\ell\mid p-1$ in which $\varepsilon^{(p-1)/\ell}\ne1$. For $\ell=2$ use $p\equiv1\pmod4$ so that either rational sign is harmless. Every representative is a unit at its evaluating prime. Thus $b=1$ and $R_K=L$.
+
+\ssect{The half-ideal subgroup} Write $H_1,\ldots,H_{20}$ for the ordered ideals with $H_j^2=(\eta_j)$. For each $j$ the certificate gives an $S$-unit $v_j$ whose divisor is even and supported on $S$. It verifies that $\eta_j v_j$ is a square up to a signed ordinary unit. Consequently $[H_j]\in J[2]$. These are twenty separate exact square tests in $K$. To verify a test write $\theta=c\beta$, clear denominators and even powers, lift a square root at an inert prime, and multiply the resulting polynomial by itself modulo the monic polynomial for $\theta$. Even a poor local choice cannot give a false positive in this last polynomial identity. The largest coefficient among these twenty square roots has 126,660 bits.
+
+The half-ideal classes have dimension at least 19 by the point independence and the one-dimensional positive unit group modulo squares. Since $J[2]$ has dimension 19, they generate $J[2]$ exactly. Their unique binary dependence has support
+\[
+ \boxed{\{2,3,5,6,11,12,13,14,19,20\}.}
+\]
+The product of the corresponding $\eta_j$ is in the squareclass of $-\varepsilon$. This identity is checked independently by an exact square root whose three coefficient bit lengths are 130,398, 130,330 and 130,262. The dyadic row in the point calculation has dot product one with this dependence. Thus the positive fundamental unit is ramified at two as a Kummer squareclass.
+
+\section{A zero-free rectangle for the Artin factor}
+Put $L(s)=\zeta_K(s)/\zeta(s)$. The irreducible cubic has Galois closure $M$ with group $S_3$. The standard representation $\rho$ is induced from either nontrivial character of $A_3$. Thus $L$ is an entire Hecke $L$-function. Its completion is, up to a constant,
+\[
+ \Lambda_\rho(s)=D^{s/2}(2\pi)^{-s}\Gamma(s)L(s),
+ \qquad \Lambda_\rho(s)=\Lambda_\rho(1-s).
+\]
+Let $\epsilon$ denote the sign character. Its conductor is $D/529$ and it is odd. In fact the squarefree negative radicand is $-D/(4\cdot23^2)\equiv3\pmod4$. The verifier checks all prime factors. The logarithmic derivatives of the archimedean and conductor factors are
+\[
+ A_\rho(s)=\tfrac12\log D-\log(2\pi)+\psi(s),\quad
+ A_\epsilon(s)=\tfrac12\log(D/529)-\tfrac12\log\pi+\tfrac12\psi((s+1)/2).
+\]
+Here $\psi=\Gamma'/\Gamma$. The proof uses the Euler products, entireness, order one and the functional equations. These facts follow from induction and the cubic-field functional equation \cite{shankar}. The comparison is in the tradition of Stechkin--Kadiri and explicit bounds for residues \cite{kadiri,louboutin}.
+
+\textbf{Lemma.} The function $L$ has no zero $\beta+i\tau$ with $1-19/20000\le\beta\le1$ and $1/50\le|\tau|\le1/2$.
+
+\textit{Proof.} Set $a=7/5000$, $s=1+a$, $S=13/8$, $\lambda=4/9$. Write $\mathcal D F(y)=\Rea(F(s+iy)-\lambda F(S+iy))$. For a real completed $L$-function, the centered Hadamard product expresses its real logarithmic derivative as a sum of Poisson kernels of its zeros. For the two zeros reflected about the critical line, the kernel at $s+iy$ is
+\[
+ F(s)=\frac{(2s-1)(m+v)}{m^2+((2s-1)^2-2m)v+v^2},
+ \quad m=s(s-1)+\beta(1-\beta),\quad v=(y-\operatorname{Im}\rho_0)^2 .
+\]
+In $F(s)-\lambda F(S)$ clear the positive denominators, put $\beta(1-\beta)=z/(4(1+z))$ and multiply by $(1+z)^3$. All sixteen nonzero rational coefficients of the resulting polynomial in $z,v$ are positive. This proves simultaneous positivity for both completed $L$-functions. A zero on the critical line contributes half of the reflected expression.
+
+Let $C(\theta)=(1+\cos\theta)(9/16+\cos\theta)^2/c_*$, with $c_*=3/4+2(9/16)+(9/16)^2$. Its cosine coefficients $c_0,\ldots,c_3$ are positive and $c_1=1$. The factorization $\zeta_M=\zeta L_\epsilon L^2$ holds also at ramified primes. Every logarithmic derivative coefficient of $-\zeta'_M/\zeta_M$ is nonnegative. Multiplication at a prime power by $C(\tau\log p^m)$ and by $p^{-ms}-\lambda p^{-mS}>0$ gives
+\[
+ \sum_{j=0}^3 c_j\,\mathcal D
+ \left(\frac{\Lambda'_\rho}{\Lambda_\rho}+\frac12\frac{\Lambda'_\epsilon}{\Lambda_\epsilon}\right)(j\tau)
+ \le\sum_{j=0}^3 c_j\,\mathcal D
+ \left(A_\rho+\tfrac12 A_\epsilon-\tfrac12\frac{\zeta'}{\zeta}\right)(j\tau).
+\]
+On the stated interval 29 closed ordinate intervals give a uniform upper bound $423.373$ for the right side. A hypothetical zero and its reflection contribute at $j=1$ at least
+\[
+ (a+d)^{-1}-\lambda\big((S-1)^{-1}+(S-d)^{-1}\big)>424.547,
+ \qquad d=19/20000 .
+\]
+All the other reflected contributions are nonnegative. The contradiction proves the lemma. \hfill$\square$
+
+
+\section{A signed comparison for the residue}
+Let $s_j=1+b_j$ and $w_j$ be the rational shifts and weights specified in the accompanying certificate, with $b_j>0$ and $\sum w_j=1$. For $d=1-\beta$ and $v=t^2$, define
+\[
+ K(d,t)=\sum_j w_j\log
+ \frac{((b_j+d)^2+v)((b_j+1-d)^2+v)}
+ {(d^2+v)((1-d)^2+v)} .
+\]
+The checker proves $K\ge0$ at every possible zero of $L$. It uses harmonicity in the strip, both reflections, the limit zero at infinite height, and the divergence to $+\infty$ at the real endpoints. It suffices to check five edges: $d=0$ for $0\le |t|\le 1/50$ and $|t|\ge1/2$, $d=19/20000$ for $1/50\le |t|\le1/2$, and $0\le d\le19/20000$ on each of the two horizontal boundaries. Orienting the argument on the full reflected strip avoids an artificial boundary at $d=1/2$ or $t=0$. Truncate at height $T$ and use uniform convergence of the kernel to zero on the top and bottom edges before passing to $T\to\infty$. For a fixed $d$ the log arguments are products of linear polynomials in $v$. At a fixed height put $z=(1/2-d)^2$ and $h=(b_j+1/2)^2$. The product in the numerator becomes
+\[
+ z^2+2(t^2-h)z+(h+t^2)^2.
+\]
+Every tangential derivative therefore has a rational numerator polynomial. The verifier clears denominators, isolates all real roots, checks their number independently by the exact Sturm sequence, and evaluates the kernel at all endpoints and stationary points by ball arithmetic. These finite tests cover each boundary interval in its entirety. The minimum principle gives the desired inequality.
+
+The symmetric Hadamard product now yields
+\[
+ \log\kappa\ \le\sum_j w_j\big\{
+ b_j(\tfrac12\log D-\log(2\pi))+\log\Gamma(1+b_j)+\log L(1+b_j)
+ \big\}.
+\]
+Indeed $\kappa=L(1)>0$, and each complete quartet contributes $K$ to the difference of the logarithms of the completions. Real or central-line pairs contribute the corresponding half kernel. A zero at the center contributes one quarter of it per unit of multiplicity. The functional equation removes the linear exponential factor of the centered product.
+
+Write $a_{p,m}=\sum_{f\mid m} f-1$, where the sum runs over the residue degrees of primes over $p$, with repetition over different primes. These are the logarithmic Euler coefficients of $L$. The deficits $d_{p,m}=2-a_{p,m}$ lie in $[0,3]$. Define $W(u)=\sum_jw_j e^{-b_j u}$. The right side of the bound becomes
+\[
+ \sum_j w_j\{b_j(\tfrac12\log D-\log(2\pi))+\log\Gamma(1+b_j)+2\log\zeta(1+b_j)\}
+ -\sum_{p,m\ge1}\frac{d_{p,m}W(m\log p)}{m p^m}.
+\]
+Every Euler factor at $p\le10^4$ is evaluated in full and checked directly by maximal-order ideal decomposition. On $10^4<p\le X$ the calculation uses all first coefficients. Put $M_0=\sup_{u\ge\log 10^4}|W(u)|$. The upper error for $p>10^4$ and $m\ge2$ is at most
+\[
+3M_0\left(\sum_{10^4<p\le 10^6}\frac{1}{p(p-1)}+10^{-6}\right).
+\]
+Indeed the whole power sum from $m=2$ is at most $1/(p(p-1))$, and the corresponding series over integers beyond $10^6$ telescopes.
+
+For each bin $[l,h)$ with $l=2^k(1+j/4096)$ and $h=l+2^k/4096$, use its exact center $c$. Put $M_1=\sup_{u\ge\log 10^4}|W(u)-W'(u)|$. The error per prime in replacing $W(\log p)/p$ by $W(\log c)/c$ is at most $M_1/(8192l)$. The program bounds both suprema by Taylor's formula over the full required interval and by decaying exponentials thereafter.
+
+
+\section{The unrestricted prime tail}
+Set $U=\log X$ and $N(u)=\max(0,-W(u))$. Beyond $X$ the omitted first coefficients contribute at most $3\sum_{p>X}N(\log p)/p$. Dusart's explicit Theorem 5.2 \cite{dusart} gives
+\[
+ |\vartheta(x)-x|<0.01x/(\log x)^2,\qquad x>7{,}713{,}133{,}853 .
+\]
+Apply Stieltjes integration by parts to $e^{-u}N(u)/u$ against $\vartheta(e^u)-e^u$. The function $N$ is absolutely continuous on compact intervals and $|N'|\le |W'|$ almost everywhere. With $\eta=0.01/U^2$ this proves
+\[
+ \sum_{p>X}\frac{N(\log p)}p
+ \le I+\eta\left(\frac{N(U)}{U}+J_1+(1+1/U)I\right),
+ \quad I=\int_U^\infty\frac{N(u)}u\,du,\quad
+ J_1=\int_U^\infty\frac{|W'(u)|}u\,du .
+\]
+On $[v,v+h]$ let $M_2$ bound $|W''|$. Subtract linear interpolation of $W$ to get an error $\le h^2M_2/8$. Convexity of $x\mapsto(-x)_+$ bounds $N$ above by the linear interpolation of its endpoint values plus that same error. With $z=\log(1+h/v)$, the integrals of the right and left interpolation basis functions against $du/u$ are $1-vz/h$ and $z-1+vz/h$. Taylor expansion at the midpoint bounds $M_2$ using $W''$, $W'''$ and a termwise absolute bound on $W^{(4)}$. For $J_1$ use $|W'(v+h/2)|+hM_2/2$. The remaining infinite integral for each exponential is at most $e^{-b_jv}/(b_jv)$.
+
+\textbf{Finite result.} The cutoff is $X=\cutoff$. Between 10,000 and $X$ the counts by number of degree-one factors are
+\begin{center}\begin{tabular}{rrr}\toprule None & One & Three\\\midrule
+\countzero & \countone & \countthree\\\bottomrule\end{tabular}\end{center}
+The finite term is below $\finitecap$, the signed tail is below $\tailcap$, and the binning and higher-power errors together are below $\errorcap$. Combining the full interval values gives $\log\kappa<\logcap$ and $\kappa<\finalcap<4k_0$. The release includes the integer counts, a program that regenerates them from the cubic, and a ball-arithmetic checker. A second tail quadrature bounds $N(u)$ on each cell from the midpoint values of $W,W'$ and an absolute second derivative bound, multiplies by the exact logarithmic cell measure, and bounds the prime powers by $3M_0/10^4$. With the same finite data and signed test this gives the weaker bound $\kappa<27.239436$, which also closes the index.
+
+\section{Checking the cubic splitting calculation}
+For a monic cubic $x^3+bx^2+cx+d$ put $P=b^2-3c$ and $Q=-2b^3+9bc-27d$. With $Y=3x+b$ the equation becomes $Y^3-3PY-Q=0$. At an unramified prime in the sieve with $P Q\ne0$, let $u,u'$ be the roots of $Z^2-QZ+P^3$ and put $v=u/u'$. Thus $v+v^{-1}=Q^2/P^3-2$. Set $m=(p-(\tfrac{-3}p))/3$. The sequence $V_k=v^k+v^{-k}$ satisfies
+\[
+ V_{2k}=V_k^2-2,\qquad V_{2k+1}=V_k V_{k+1}-V_1.
+\]
+Suppose the cubic discriminant is a square modulo $p$. For $p\equiv1\pmod3$ the two resolvent roots belong to $\mathbb F_p$ and $v^m=u^{2m}$ since $uu'=P^3$. The cubic splits exactly when $u^m=1$. For $p\equiv2\pmod3$, Frobenius exchanges $u,u'$, and $u^m/P$ is a cube root of unity. The cube roots $w^3=u$ satisfy $w^{p+1}=u^m$, since $3m=p+1$. The three roots $w+P/w$ of the cubic are rational exactly when $u^m=P$. Also $v^m=(u^m/P)^2$ in this case, using $3m=p+1$ and $P^{p-1}=1$. Thus $V_m=2$ gives three factors and $V_m=-1$ gives none.
+
+If the discriminant is a nonsquare, the cubic has exactly one rational root. For the optional parallel implementation, the resolvent torus then has order $p+(\tfrac{-3}p)$, relatively prime to three. This excludes $V_m=-1$. Its gcd with $m$ divides two, so $V_m=2$ would require $v=\pm1$. These are precisely the ramification or $Q=0$ exceptions. The verifier handles $P=0$ by a cube test and $Q=0$ by $Y(Y^2-3P)$. Since the only discriminant primes exceeding $10^4$ are both greater than $2^{42}$, every prime between $10^4$ and $X$ is outside the cubic index and the ramification set.
+
+
+
+\section{From the strict index bound to exact rank}
+Put $k_0=2\pi\,2^{20}R_K/\sqrt D$. The certified regulator gives $k_0>6.85871253248647$. The class number formula and the preceding residue bound yield
+\[
+ \kappa=n k_0<27.209390<4k_0,\qquad n\in\{1,2,3\}.
+\]
+Since $2^q\mid n$, one obtains $q\le1$. Abstractly $J\subset J\oplus\mathbb Z/2$ has index two and $q=1$, so the inequality alone leaves a genuine alternative. We exclude it on this curve by parity.
+
+Let $S=\Sel_{2^\infty}(E/\Q)$, $r=\rk E(\Q)$, and let $F$ denote the quotient of $\Sha[2^\infty]$ by its maximal divisible subgroup. The $2$-Selmer group is finite. Kummer theory and cofiniteness over $\mathbb Z_2$ give
+$\Sha[2^\infty]\simeq(\mathbb Q_2/\mathbb Z_2)^s\oplus F$ with $F$ finite. In the exact sequence
+\[
+0\longrightarrow E(\Q)\otimes\mathbb Q_2/\mathbb Z_2
+\longrightarrow S\longrightarrow\Sha[2^\infty]\longrightarrow0
+\]
+the first term has corank $r$, so $\operatorname{corank}S=r+s$. The Cassels--Tate pairing is alternating for the polarization of an elliptic curve induced by its rational origin; its kernels are the maximal divisible subgroups \cite{poonen}. The induced form on $F$ is perfect and alternating. A maximal-order element pairs primitively with a second one; splitting off the resulting hyperbolic plane and iterating shows that cyclic invariants occur in equal pairs. Thus $\dim F[2]$ is even.
+The finite Kummer sequence now gives
+\[
+ \dim\Sel_2(E/\Q)=r+\dim E(\Q)[2]+s+\dim F[2]
+ \equiv\operatorname{corank}S \pmod 2,
+\]
+since $E(\Q)[2]=0$. This argument permits $s>0$.
+
+In increasing order of the bad primes the finite local root numbers are
+\[
+(-1,-1,-1,-1,+1,+1,-1,+1,+1,+1,-1,+1,+1).
+\]
+The real root number is $-1$. The product is $-1$. The unconditional $p$-primary parity theorem over $\Q$ \cite{dokchitser} applies with $p=2$ and gives odd corank for $S$. Thus $25+q$ is odd, $q=0$, $n\in\{1,3\}$, and the $2$-Sylow subgroup of $G$ is $J$.
+
+Finally the point classes have dimension 25 in $E(\Q)/2E(\Q)$. Exactness of
+\[
+0\longrightarrow E(\Q)/2E(\Q)\longrightarrow\Sel_2(E/\Q)
+\longrightarrow\Sha(E/\Q)[2]\longrightarrow0
+\]
+proves rank 25 and $\Sha[2]=0$. Multiplying an element of order $2^m$ by $2^{m-1}$ would give an element of order two, so $\Sha[2^\infty]=0$. The two independence matrices exclude 2 and 3 from the index of the given point subgroup.\hfill$\square$
+
+\section{Reproducibility and attribution}
+The exact factorizations, local matrices, signed relations, unit witnesses, Frobenius histograms, 24 signed weights and verifiers accompany the paper. The appendix specifies the point and weight order. The original prime census used approximately 7.05 core-hours. Its histogram rows retain the three class counts in each nonempty bin, not a list of all individual primes. The scalar C++ implementation uses only integer operations. An alternative eight-lane implementation uses an exact Lucas ladder in radix $2^{52}$. For initialization, a binary64 product and its fused multiply-add residual exactly represent the product of two integers below $p$. At $p<2^{45}$, rounding the product times the rounded reciprocal gives a quotient differing from the true quotient by less than $1/2+1/32$. Each compensated modular remainder is an exactly representable integer, and one correction suffices. Integer Euclidean quotients in the lane-wise inverse are correct because the distance to the next integer for a nonintegral $b/a$ is at least $1/a$, while $b/2^{52}<1$. The scalar counter provides a replay without floating-point initialization. The software documentation distinguishes the finite-certificate replay, independent root tests and full recount.
+
+Cremona and Brumer's finite-field method supplies the binary point test \cite{cremona}. The class-group approach to exact rank has precedents in Brumer--Kramer and Klagsbrun--Sherman--Weigandt \cite{brumer,ksw}. The implementation of Jain supplied candidate relations; each relation and its required saturation is checked here. The mixed-sign logarithmic test and its computed constants are specific to this field. The general explicit-formula and residue methods are classical. The work claims no general priority for using signed comparisons or Euler factors to bound residues. We acknowledge the original fibration and the earlier point computation, the PARI/GP and FLINT projects, ICARM and its public verifier. OpenAI Codex assisted with the mathematical argument, program development, computational checking and manuscript preparation.
+
+
+\clearpage\appendix\section{The 25 rational points}
+These are affine coordinates on the minimal equation, in the column order used by both independence certificates.
+\input{points_table}
+\section{The rational test at $X=2^{42}$}
+In the signed logarithmic inequality take $b_j=d_j/400$ and $w_j=n_j/10^{10}$. The table is read down the left columns, then down the right columns.
+\input{weights_table}
+\clearpage{\small\bibliographystyle{plain}\bibliography{references}}
+\end{document}
