@@ -4,8 +4,8 @@ For the fiber at $T=-387/257$ of the discriminant-1152 K3 pencil,
 
 ```math
 \begin{aligned}
-\operatorname{rank} E(\mathbb{Q}) &= 25, \\
-\operatorname{Sha}(E/\mathbb{Q})[2^{\infty}] &= 0.
+\mathrm{rank}\,E(\mathbb{Q}) &= 25, \\
+\mathrm{Sha}(E/\mathbb{Q})[2^{\infty}] &= 0.
 \end{aligned}
 ```
 
